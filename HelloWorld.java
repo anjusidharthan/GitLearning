@@ -8,5 +8,6 @@ public class HelloWorld {
 	System.out.println("Learning version control!");
 	System.out.println("This change is in feature-message branch");
 	System.out.println("New change in main branch");
+	System.out.println("Learning Git Rebase");
     }
 }
